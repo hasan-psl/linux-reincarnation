@@ -27,6 +27,7 @@ import {
   filterByCategory 
 } from './data/distributions';
 import { getPerformanceSettings } from './lib/performance';
+import { GlassPanel } from './components/GlassPanel';
 
 export default function Home() {
   // State management
@@ -296,6 +297,75 @@ export default function Home() {
             <p className="text-foreground-muted text-sm">
               Built with ❤️ using Next.js, Tailwind CSS, and Framer Motion
             </p>
+
+            {/* Contact block */}
+            <div className="mt-6 flex justify-center">
+              <GlassPanel
+                variant="elevated"
+                accent="blue"
+                hoverable
+                className="inline-flex flex-col sm:flex-row items-center gap-3 px-6 py-4"
+              >
+                <div className="text-left">
+                  <p className="text-foreground text-base font-semibold">
+                    Contact: Hasan Imroz
+                  </p>
+                  <p className="text-foreground-muted text-sm">
+                    Always happy to connect or take PRs.
+                  </p>
+                </div>
+                <div className="flex flex-wrap justify-center gap-3">
+                  <motion.a
+                    href="https://github.com/hasan-psl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    whileHover={shouldReduceMotion ? {} : { scale: 1.05, y: -2 }}
+                    whileTap={shouldReduceMotion ? {} : { scale: 0.95 }}
+                    className="px-4 py-2 rounded-full bg-glass-bg border border-glass-border text-foreground font-semibold flex items-center gap-2 hover:text-accent-blue transition-colors"
+                  >
+                    <span>GitHub</span>
+                    <svg
+                      className="w-4 h-4"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                      />
+                    </svg>
+                  </motion.a>
+                  <motion.a
+                    href="https://github.com/hasan-psl/linux-reincarnation"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    whileHover={shouldReduceMotion ? {} : { scale: 1.05, y: -2 }}
+                    whileTap={shouldReduceMotion ? {} : { scale: 0.95 }}
+                    className="px-4 py-2 rounded-full bg-glass-bg border border-glass-border text-foreground font-semibold flex items-center gap-2 hover:text-accent-purple transition-colors"
+                  >
+                    <span>Project Repo</span>
+                    <svg
+                      className="w-4 h-4"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                      />
+                    </svg>
+                  </motion.a>
+                </div>
+              </GlassPanel>
+            </div>
           </motion.footer>
         </main>
       </div>
