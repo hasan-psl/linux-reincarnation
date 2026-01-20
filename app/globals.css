@@ -1,26 +1,315 @@
+/**
+ * Global CSS Styles - Design System
+ * 
+ * This file defines our global design system with:
+ * - Dark mode by default (colorful but not neon)
+ * - Glassmorphism (Apple liquid glass) effects
+ * - Smooth animations and transitions
+ * - Typography scale
+ * 
+ * Design Philosophy:
+ * - Dark backgrounds with colorful accents
+ * - Translucent glass panels with backdrop blur
+ * - Soft gradients and subtle shadows
+ * - Smooth, jank-free animations
+ */
+
 @import "tailwindcss";
 
+/* ============================================
+   COLOR SYSTEM - Dark Mode First
+   ============================================ */
+
+/* Dark Mode (Default) - Colorful but not neon */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Base Colors - Deep, rich backgrounds */
+  --background: #0a0a12;
+  --background-elevated: #12121a;
+  --background-hover: #1a1a24;
+  
+  /* Text Colors - High contrast for readability */
+  --foreground: #f0f0f5;
+  --foreground-muted: #a0a0b0;
+  --foreground-subtle: #707080;
+  
+  /* Glass Panel Colors - Translucent with blur */
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-hover: rgba(255, 255, 255, 0.08);
+  
+  /* Accent Colors - Colorful but muted */
+  --accent-blue: #5b8def;
+  --accent-purple: #9b7ed8;
+  --accent-pink: #d87eb8;
+  --accent-cyan: #5bd8ef;
+  --accent-green: #7ed89b;
+  --accent-orange: #ef9b5b;
+  
+  /* Gradient Colors - Subtle, soft gradients */
+  --gradient-start: #1a1a2e;
+  --gradient-mid: #16213e;
+  --gradient-end: #0f3460;
+  
+  /* Shadow Colors - Soft, colored shadows */
+  --shadow-sm: rgba(91, 141, 239, 0.1);
+  --shadow-md: rgba(155, 126, 216, 0.15);
+  --shadow-lg: rgba(216, 126, 184, 0.2);
 }
+
+/* Light Mode (Optional) - Soft, pastel colors */
+.light {
+  /* Base Colors - Light, airy backgrounds */
+  --background: #f5f5fa;
+  --background-elevated: #ffffff;
+  --background-hover: #f0f0f5;
+  
+  /* Text Colors - Dark for readability */
+  --foreground: #1a1a24;
+  --foreground-muted: #606070;
+  --foreground-subtle: #9090a0;
+  
+  /* Glass Panel Colors - Subtle translucency */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.1);
+  --glass-hover: rgba(255, 255, 255, 0.85);
+  
+  /* Accent Colors - Softer in light mode */
+  --accent-blue: #4a7dd4;
+  --accent-purple: #8b6dc8;
+  --accent-pink: #c86da8;
+  --accent-cyan: #4bc8d4;
+  --accent-green: #6dc88b;
+  --accent-orange: #d48b4a;
+  
+  /* Gradient Colors - Light, subtle */
+  --gradient-start: #e8e8f5;
+  --gradient-mid: #f0f0fa;
+  --gradient-end: #f8f8ff;
+  
+  /* Shadow Colors - Subtle shadows */
+  --shadow-sm: rgba(0, 0, 0, 0.05);
+  --shadow-md: rgba(0, 0, 0, 0.08);
+  --shadow-lg: rgba(0, 0, 0, 0.12);
+}
+
+/* ============================================
+   TAILWIND THEME CONFIGURATION
+   ============================================ */
 
 @theme inline {
+  /* Color System */
   --color-background: var(--background);
+  --color-background-elevated: var(--background-elevated);
+  --color-background-hover: var(--background-hover);
   --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-subtle: var(--foreground-subtle);
+  
+  /* Glass Colors */
+  --color-glass-bg: var(--glass-bg);
+  --color-glass-border: var(--glass-border);
+  --color-glass-hover: var(--glass-hover);
+  
+  /* Accent Colors */
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-purple: var(--accent-purple);
+  --color-accent-pink: var(--accent-pink);
+  --color-accent-cyan: var(--accent-cyan);
+  --color-accent-green: var(--accent-green);
+  --color-accent-orange: var(--accent-orange);
+  
+  /* Typography */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  /* Typography Scale */
+  --font-size-xs: 0.75rem;      /* 12px */
+  --font-size-sm: 0.875rem;     /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-lg: 1.125rem;     /* 18px */
+  --font-size-xl: 1.25rem;      /* 20px */
+  --font-size-2xl: 1.5rem;      /* 24px */
+  --font-size-3xl: 1.875rem;    /* 30px */
+  --font-size-4xl: 2.25rem;     /* 36px */
+  --font-size-5xl: 3rem;        /* 48px */
+  --font-size-6xl: 3.75rem;     /* 60px */
+  --font-size-7xl: 4.5rem;      /* 72px */
+  
+  /* Line Heights */
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+  
+  /* Letter Spacing */
+  --letter-spacing-tighter: -0.05em;
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+  --letter-spacing-widest: 0.1em;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ============================================
+   GLOBAL STYLES
+   ============================================ */
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition-property: background-color, border-color, color, fill, stroke, opacity, transform, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+/* Enhanced smooth transition when theme is changing */
+.theme-transitioning * {
+  transition-property: background-color, border-color, color, fill, stroke, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+/* Respect reduced motion for theme transitions */
+@media (prefers-reduced-motion: reduce) {
+  .theme-transitioning * {
+    transition-duration: 0.01ms !important;
   }
 }
 
+/* Base body styles */
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--letter-spacing-normal);
+  overflow-x: hidden;
+  /* Smooth scrolling - respects reduced motion */
+  scroll-behavior: smooth;
+  /* Better font rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  /* Disable parallax effects */
+  [style*="transform"] {
+    transform: none !important;
+  }
+}
+
+/* Default dark mode - apply dark class by default */
+html {
+  color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+/* ============================================
+   GLASSMORPHISM UTILITIES
+   ============================================ */
+
+/* Glass panel base styles - can be applied with classes */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+}
+
+.glass-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-hover:hover {
+  background: var(--glass-hover);
+  border-color: var(--glass-border);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   TYPOGRAPHY UTILITIES
+   ============================================ */
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  color: var(--foreground);
+}
+
+h1 {
+  font-size: var(--font-size-5xl);
+  font-weight: 800;
+}
+
+h2 {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: var(--font-size-3xl);
+  font-weight: 600;
+}
+
+h4 {
+  font-size: var(--font-size-2xl);
+  font-weight: 600;
+}
+
+/* Body text */
+p {
+  line-height: var(--line-height-relaxed);
+  color: var(--foreground-muted);
+}
+
+/* Links */
+a {
+  color: var(--accent-blue);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-cyan);
+}
+
+/* ============================================
+   SCROLLBAR STYLING
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--glass-bg);
+  border-radius: 5px;
+  border: 2px solid var(--background);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--glass-hover);
 }

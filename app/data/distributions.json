@@ -1,0 +1,1147 @@
+{
+  "distributions": [
+    {
+      "slug": "ubuntu",
+      "name": "Ubuntu",
+      "logoUrl": "https://assets.ubuntu.com/v1/29985a98-ubuntu-logo32.png",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#E95420",
+        "secondary": "#77216F"
+      },
+      "description": "The world's most popular Linux distribution, known for ease of use and strong community support.",
+      "strengths": [
+        "Excellent hardware support",
+        "Large software repository",
+        "Strong community and documentation",
+        "Regular LTS releases for stability",
+        "Easy installation process"
+      ],
+      "weaknesses": [
+        "Can be resource-heavy",
+        "Some privacy concerns with telemetry",
+        "Less customizable than Arch-based distros"
+      ],
+      "targetUsers": [
+        "Beginners",
+        "Developers",
+        "System Administrators",
+        "Students"
+      ],
+      "baseDistro": "Debian",
+      "category": "Desktop",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://ubuntu.com"
+    },
+    {
+      "slug": "arch-linux",
+      "name": "Arch Linux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Arch_Linux_%22Crystal%22_icon.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#1793D1",
+        "secondary": "#0F3460"
+      },
+      "description": "A lightweight, flexible Linux distribution for experienced users who want full control.",
+      "strengths": [
+        "Minimal base installation",
+        "Rolling release model",
+        "Extensive documentation (Arch Wiki)",
+        "Highly customizable",
+        "Access to AUR (Arch User Repository)"
+      ],
+      "weaknesses": [
+        "Steep learning curve",
+        "Requires manual configuration",
+        "No GUI installer by default",
+        "Can break if not maintained properly"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "Developers",
+        "System Administrators"
+      ],
+      "baseDistro": null,
+      "category": "Desktop",
+      "releaseModel": "Rolling",
+      "packageManager": "pacman",
+      "officialWebsite": "https://archlinux.org"
+    },
+    {
+      "slug": "fedora",
+      "name": "Fedora",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Fedora_icon_%282021%29.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#294172",
+        "secondary": "#3C6EB4"
+      },
+      "description": "Cutting-edge Linux distribution sponsored by Red Hat, featuring the latest open source technologies.",
+      "strengths": [
+        "Latest software versions",
+        "Strong security features (SELinux)",
+        "Excellent for developers",
+        "Good documentation",
+        "Innovative features"
+      ],
+      "weaknesses": [
+        "Shorter support cycle (13 months)",
+        "Can be less stable than LTS distros",
+        "Smaller software repository than Ubuntu"
+      ],
+      "targetUsers": [
+        "Developers",
+        "System Administrators",
+        "Students"
+      ],
+      "baseDistro": null,
+      "category": "Desktop",
+      "releaseModel": "Fixed",
+      "packageManager": "dnf",
+      "officialWebsite": "https://fedoraproject.org"
+    },
+    {
+      "slug": "debian",
+      "name": "Debian",
+      "logoUrl": "https://www.debian.org/logos/openlogo-nd-100.png",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#A80030",
+        "secondary": "#D70A53"
+      },
+      "description": "The universal operating system, known for stability and being the foundation for many other distros.",
+      "strengths": [
+        "Extremely stable",
+        "Large software repository",
+        "Strong commitment to free software",
+        "Excellent for servers",
+        "Long support cycles"
+      ],
+      "weaknesses": [
+        "Older software versions",
+        "Less user-friendly for beginners",
+        "Slower release cycle"
+      ],
+      "targetUsers": [
+        "System Administrators",
+        "Enterprise Users",
+        "Power Users"
+      ],
+      "baseDistro": null,
+      "category": "Server",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://www.debian.org"
+    },
+    {
+      "slug": "linux-mint",
+      "name": "Linux Mint",
+      "logoUrl": "https://raw.githubusercontent.com/linuxmint/brand-logo/master/ring.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#87CF3E",
+        "secondary": "#2D8659"
+      },
+      "description": "An elegant, easy-to-use Linux distribution based on Ubuntu, perfect for Windows users transitioning to Linux.",
+      "strengths": [
+        "Very user-friendly",
+        "Familiar desktop environment",
+        "Good multimedia support out of the box",
+        "Stable and reliable",
+        "Great for Windows migrants"
+      ],
+      "weaknesses": [
+        "Less cutting-edge than Fedora",
+        "Smaller community than Ubuntu",
+        "Can feel dated compared to modern distros"
+      ],
+      "targetUsers": [
+        "Beginners",
+        "Students",
+        "Privacy Enthusiasts"
+      ],
+      "baseDistro": "Ubuntu",
+      "category": "Beginner-Friendly",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://linuxmint.com"
+    },
+    {
+      "slug": "zorin-os",
+      "name": "Zorin OS",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Zorin_OS.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#0E70D4",
+        "secondary": "#1E88E5"
+      },
+      "description": "A beautiful Linux distribution designed to make your computer faster, more powerful, and secure.",
+      "strengths": [
+        "Windows-like interface",
+        "Very beginner-friendly",
+        "Good performance",
+        "Professional appearance",
+        "Strong hardware support"
+      ],
+      "weaknesses": [
+        "Some features require paid version",
+        "Smaller community than Ubuntu",
+        "Less customization options"
+      ],
+      "targetUsers": [
+        "Beginners",
+        "Students",
+        "Enterprise Users"
+      ],
+      "baseDistro": "Ubuntu",
+      "category": "Beginner-Friendly",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://zorin.com"
+    },
+    {
+      "slug": "pop-os",
+      "name": "Pop!_OS",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Pop%21_OS_Icon.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#48B9C7",
+        "secondary": "#0F4C75"
+      },
+      "description": "A Linux distribution designed for STEM and creative professionals, featuring a beautiful interface.",
+      "strengths": [
+        "Excellent for developers",
+        "Great GPU support (NVIDIA)",
+        "Beautiful default theme",
+        "Good for gaming",
+        "System76 hardware optimization"
+      ],
+      "weaknesses": [
+        "Smaller community than Ubuntu",
+        "Less software in default repos",
+        "Tied to System76 hardware focus"
+      ],
+      "targetUsers": [
+        "Developers",
+        "Gamers",
+        "Content Creators",
+        "Students"
+      ],
+      "baseDistro": "Ubuntu",
+      "category": "Desktop",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://pop.system76.com"
+    },
+    {
+      "slug": "elementary-os",
+      "name": "elementary OS",
+      "logoUrl": "https://elementary.io/images/brand/logomark-white.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#390D02",
+        "secondary": "#D32E2E"
+      },
+      "description": "A fast and open replacement for Windows and macOS, featuring a beautiful, consistent design.",
+      "strengths": [
+        "Beautiful, macOS-like interface",
+        "Consistent design language",
+        "Lightweight and fast",
+        "Good for beginners",
+        "Focus on user experience"
+      ],
+      "weaknesses": [
+        "Limited customization",
+        "Smaller software repository",
+        "Some apps require payment",
+        "Less flexibility than other distros"
+      ],
+      "targetUsers": [
+        "Beginners",
+        "Students",
+        "Content Creators"
+      ],
+      "baseDistro": "Ubuntu",
+      "category": "Beginner-Friendly",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://elementary.io"
+    },
+    {
+      "slug": "deepin",
+      "name": "Deepin",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Deepin_logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#0078D4",
+        "secondary": "#00A4EF"
+      },
+      "description": "An elegant, user-friendly Linux distribution with a beautiful desktop environment.",
+      "strengths": [
+        "Stunning desktop environment",
+        "Very user-friendly",
+        "Beautiful default applications",
+        "Good for beginners",
+        "Modern interface"
+      ],
+      "weaknesses": [
+        "Privacy concerns (Chinese origin)",
+        "Can be resource-heavy",
+        "Limited customization",
+        "Smaller community"
+      ],
+      "targetUsers": [
+        "Beginners",
+        "Students"
+      ],
+      "baseDistro": "Debian",
+      "category": "Beginner-Friendly",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://www.deepin.org"
+    },
+    {
+      "slug": "rhel",
+      "name": "RHEL",
+      "logoUrl": "https://static.redhat.com/libs/redhat/brand-assets/2/corp/logo--on-dark.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#EE0000",
+        "secondary": "#CC0000"
+      },
+      "description": "Red Hat Enterprise Linux - A stable, secure, and high-performance operating system for enterprise environments.",
+      "strengths": [
+        "Enterprise-grade stability",
+        "Long-term support (10 years)",
+        "Strong security features",
+        "Excellent support and certification",
+        "Widely used in enterprise"
+      ],
+      "weaknesses": [
+        "Requires paid subscription",
+        "Older software versions",
+        "Less suitable for desktop use",
+        "Expensive for small businesses"
+      ],
+      "targetUsers": [
+        "Enterprise Users",
+        "System Administrators"
+      ],
+      "baseDistro": null,
+      "category": "Enterprise",
+      "releaseModel": "Fixed",
+      "packageManager": "yum",
+      "officialWebsite": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
+    },
+    {
+      "slug": "rocky-linux",
+      "name": "Rocky Linux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Rocky_Linux_logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#10B981",
+        "secondary": "#059669"
+      },
+      "description": "A community enterprise operating system designed to be 100% bug-for-bug compatible with RHEL.",
+      "strengths": [
+        "RHEL compatible",
+        "Free and open source",
+        "Enterprise-grade stability",
+        "Strong community support",
+        "Long-term support"
+      ],
+      "weaknesses": [
+        "Newer project (less established)",
+        "Older software versions",
+        "Primarily for servers",
+        "Less desktop-focused"
+      ],
+      "targetUsers": [
+        "Enterprise Users",
+        "System Administrators"
+      ],
+      "baseDistro": "RHEL",
+      "category": "Enterprise",
+      "releaseModel": "Fixed",
+      "packageManager": "dnf",
+      "officialWebsite": "https://rockylinux.org"
+    },
+    {
+      "slug": "almalinux",
+      "name": "AlmaLinux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/AlmaLinux_Icon_Logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#1E88E5",
+        "secondary": "#1565C0"
+      },
+      "description": "An open-source, community-driven Linux operating system that fills the gap left by CentOS.",
+      "strengths": [
+        "RHEL compatible",
+        "Free and open source",
+        "Enterprise-focused",
+        "CloudLinux backing",
+        "Long-term support"
+      ],
+      "weaknesses": [
+        "Newer project",
+        "Older software versions",
+        "Server-focused",
+        "Less desktop applications"
+      ],
+      "targetUsers": [
+        "Enterprise Users",
+        "System Administrators"
+      ],
+      "baseDistro": "RHEL",
+      "category": "Enterprise",
+      "releaseModel": "Fixed",
+      "packageManager": "dnf",
+      "officialWebsite": "https://almalinux.org"
+    },
+    {
+      "slug": "opensuse-leap",
+      "name": "openSUSE Leap",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/OpenSUSE_Logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#73BA25",
+        "secondary": "#528222"
+      },
+      "description": "A stable, easy-to-use, and versatile Linux distribution for desktop and server use.",
+      "strengths": [
+        "Very stable",
+        "Excellent YaST configuration tool",
+        "Good for both desktop and server",
+        "Strong community",
+        "Regular releases"
+      ],
+      "weaknesses": [
+        "Smaller community than Ubuntu",
+        "Less software in repos",
+        "Can be slower to adopt new features",
+        "Less beginner-friendly"
+      ],
+      "targetUsers": [
+        "System Administrators",
+        "Developers",
+        "Power Users"
+      ],
+      "baseDistro": null,
+      "category": "Desktop",
+      "releaseModel": "Fixed",
+      "packageManager": "zypper",
+      "officialWebsite": "https://www.opensuse.org"
+    },
+    {
+      "slug": "gentoo",
+      "name": "Gentoo",
+      "logoUrl": "https://www.gentoo.org/assets/img/logo/gentoo-logo.png",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#54487A",
+        "secondary": "#7E52A0"
+      },
+      "description": "A highly customizable, source-based Linux distribution for advanced users and developers.",
+      "strengths": [
+        "Source-based package management",
+        "Extreme customization",
+        "Optimized for specific hardware",
+        "USE flags for fine-grained control",
+        "Excellent documentation"
+      ],
+      "weaknesses": [
+        "Very steep learning curve",
+        "Time-consuming compilation",
+        "Requires significant technical knowledge",
+        "Not suitable for beginners"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "Developers",
+        "System Administrators"
+      ],
+      "baseDistro": null,
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "portage",
+      "officialWebsite": "https://www.gentoo.org"
+    },
+    {
+      "slug": "alpine-linux",
+      "name": "Alpine Linux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/New_Logo_Alpine_Linux.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#0D597F",
+        "secondary": "#1E88E5"
+      },
+      "description": "A security-oriented, lightweight Linux distribution based on musl libc and BusyBox.",
+      "strengths": [
+        "Extremely lightweight",
+        "Very secure",
+        "Excellent for containers",
+        "Minimal resource usage",
+        "Fast boot times"
+      ],
+      "weaknesses": [
+        "Limited software availability",
+        "musl libc compatibility issues",
+        "Less suitable for desktop",
+        "Requires more technical knowledge"
+      ],
+      "targetUsers": [
+        "System Administrators",
+        "Developers",
+        "Security Professionals"
+      ],
+      "baseDistro": null,
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "apk",
+      "officialWebsite": "https://alpinelinux.org"
+    },
+    {
+      "slug": "manjaro",
+      "name": "Manjaro",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Manjaro-logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#35BF5C",
+        "secondary": "#2E7D32"
+      },
+      "description": "A user-friendly, Arch-based Linux distribution with a focus on accessibility and ease of use.",
+      "strengths": [
+        "User-friendly Arch alternative",
+        "GUI installer",
+        "Access to AUR",
+        "Good hardware detection",
+        "Multiple desktop environments"
+      ],
+      "weaknesses": [
+        "Can be less stable than pure Arch",
+        "Smaller community than Ubuntu",
+        "Some packages delayed from Arch"
+      ],
+      "targetUsers": [
+        "Beginners",
+        "Developers",
+        "Gamers"
+      ],
+      "baseDistro": "Arch Linux",
+      "category": "Desktop",
+      "releaseModel": "Rolling",
+      "packageManager": "pacman",
+      "officialWebsite": "https://manjaro.org"
+    },
+    {
+      "slug": "endeavouros",
+      "name": "EndeavourOS",
+      "logoUrl": "https://raw.githubusercontent.com/endeavouros-team/Branding/refs/heads/main/icons/endeavouros-dark.png",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#FF6B35",
+        "secondary": "#F7931E"
+      },
+      "description": "A terminal-centric distro built on Arch Linux, offering a friendly community and rolling release model.",
+      "strengths": [
+        "Arch-based with friendly installer",
+        "Terminal-focused workflow",
+        "Access to AUR",
+        "Friendly community",
+        "Multiple desktop options"
+      ],
+      "weaknesses": [
+        "Requires some Linux knowledge",
+        "Smaller community than Manjaro",
+        "Less beginner-friendly",
+        "Terminal-heavy"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "Developers"
+      ],
+      "baseDistro": "Arch Linux",
+      "category": "Desktop",
+      "releaseModel": "Rolling",
+      "packageManager": "pacman",
+      "officialWebsite": "https://endeavouros.com"
+    },
+    {
+      "slug": "nixos",
+      "name": "NixOS",
+      "logoUrl": "https://brand.nixos.org/logos/nixos-logo-default-gradient-white-regular-horizontal-recommended.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#5277C3",
+        "secondary": "#7B68EE"
+      },
+      "description": "A unique Linux distribution built on the Nix package manager, offering atomic upgrades and rollbacks.",
+      "strengths": [
+        "Atomic upgrades and rollbacks",
+        "Reproducible builds",
+        "Declarative system configuration",
+        "Multiple package versions",
+        "Excellent for development"
+      ],
+      "weaknesses": [
+        "Steep learning curve",
+        "Unique package management",
+        "Smaller software repository",
+        "Requires significant learning"
+      ],
+      "targetUsers": [
+        "Developers",
+        "Power Users",
+        "System Administrators"
+      ],
+      "baseDistro": null,
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "nix",
+      "officialWebsite": "https://nixos.org"
+    },
+    {
+      "slug": "kali-linux",
+      "name": "Kali Linux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kali_Linux_2.0_wordmark.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#557C94",
+        "secondary": "#00D9FF"
+      },
+      "description": "A Debian-based Linux distribution designed for digital forensics and penetration testing.",
+      "strengths": [
+        "Pre-installed security tools",
+        "Excellent for security professionals",
+        "Regular updates",
+        "Strong documentation",
+        "Large security tool repository"
+      ],
+      "weaknesses": [
+        "Not suitable for general use",
+        "Can be resource-intensive",
+        "Requires security knowledge",
+        "Some tools require root access"
+      ],
+      "targetUsers": [
+        "Security Professionals",
+        "Penetration Testers"
+      ],
+      "baseDistro": "Debian",
+      "category": "Security",
+      "releaseModel": "Rolling",
+      "packageManager": "apt",
+      "officialWebsite": "https://www.kali.org"
+    },
+    {
+      "slug": "parrot-os",
+      "name": "Parrot OS",
+      "logoUrl": "https://gitlab.com/parrotsec/graphics/-/raw/master/logo/parrotsec-logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#CE272D",
+        "secondary": "#E63946"
+      },
+      "description": "A security-oriented Linux distribution designed for penetration testing, computer forensics, and privacy.",
+      "strengths": [
+        "Comprehensive security tools",
+        "Privacy-focused",
+        "Multiple editions",
+        "Good for forensics",
+        "Regular updates"
+      ],
+      "weaknesses": [
+        "Not for general use",
+        "Resource-intensive",
+        "Requires security expertise",
+        "Smaller community than Kali"
+      ],
+      "targetUsers": [
+        "Security Professionals",
+        "Penetration Testers",
+        "Privacy Enthusiasts"
+      ],
+      "baseDistro": "Debian",
+      "category": "Security",
+      "releaseModel": "Rolling",
+      "packageManager": "apt",
+      "officialWebsite": "https://parrotsec.org"
+    },
+    {
+      "slug": "bazzite",
+      "name": "Bazzite",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bazzite_Logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#7B2CBF",
+        "secondary": "#9D4EDD"
+      },
+      "description": "A gaming-focused Linux distribution optimized for Steam Deck and desktop gaming.",
+      "strengths": [
+        "Optimized for gaming",
+        "Steam Deck support",
+        "Great GPU drivers",
+        "Gaming-focused tools",
+        "Good performance"
+      ],
+      "weaknesses": [
+        "Newer project",
+        "Smaller community",
+        "Gaming-focused (less general use)",
+        "Requires gaming hardware"
+      ],
+      "targetUsers": [
+        "Gamers",
+        "Content Creators"
+      ],
+      "baseDistro": "Fedora",
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "dnf",
+      "officialWebsite": "https://bazzite.gg"
+    },
+    {
+      "slug": "nobara-project",
+      "name": "Nobara Project",
+      "logoUrl": "https://nobaraproject.org/img/nobara-icon.png",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#FF6B9D",
+        "secondary": "#C44569"
+      },
+      "description": "A Fedora-based Linux distribution optimized for gaming and content creation.",
+      "strengths": [
+        "Gaming optimizations",
+        "Content creation tools",
+        "Pre-configured multimedia",
+        "Good performance",
+        "Fedora base"
+      ],
+      "weaknesses": [
+        "Smaller community",
+        "Newer project",
+        "Less stable than base Fedora",
+        "Gaming-focused"
+      ],
+      "targetUsers": [
+        "Gamers",
+        "Content Creators",
+        "Developers"
+      ],
+      "baseDistro": "Fedora",
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "dnf",
+      "officialWebsite": "https://nobaraproject.org"
+    },
+    {
+      "slug": "tails",
+      "name": "Tails",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tails-logo-flat-inverted_%28new%29.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#563D7C",
+        "secondary": "#6F42C1"
+      },
+      "description": "The Amnesic Incognito Live System - A privacy-focused Linux distribution that leaves no trace.",
+      "strengths": [
+        "Maximum privacy",
+        "Amnesic (leaves no trace)",
+        "Tor by default",
+        "Live system",
+        "Strong encryption"
+      ],
+      "weaknesses": [
+        "Not for daily use",
+        "Slower due to Tor",
+        "Limited software",
+        "Requires USB/DVD",
+        "Privacy-focused only"
+      ],
+      "targetUsers": [
+        "Privacy Enthusiasts",
+        "Security Professionals",
+        "Journalists"
+      ],
+      "baseDistro": "Debian",
+      "category": "Security",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://tails.net"
+    },
+    {
+      "slug": "mx-linux",
+      "name": "MX Linux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/MX_LINUX_Logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#00A8E8",
+        "secondary": "#0077BE"
+      },
+      "description": "A midweight Linux distribution based on Debian, featuring a beautiful Xfce desktop.",
+      "strengths": [
+        "Lightweight and fast",
+        "Beautiful Xfce desktop",
+        "Good hardware support",
+        "Stable Debian base",
+        "User-friendly tools"
+      ],
+      "weaknesses": [
+        "Smaller community",
+        "Less cutting-edge",
+        "Xfce-focused",
+        "Less software than Ubuntu"
+      ],
+      "targetUsers": [
+        "Beginners",
+        "Students",
+        "Power Users"
+      ],
+      "baseDistro": "Debian",
+      "category": "Desktop",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://mxlinux.org"
+    },
+    {
+      "slug": "raspberry-pi-os",
+      "name": "Raspberry Pi OS",
+      "logoUrl": "https://assets.raspberrypi.com/static/logo-663a71244b0e42ebedb0ddd72abcae73.png",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#C51A4A",
+        "secondary": "#E91E63"
+      },
+      "description": "The official operating system for Raspberry Pi computers, optimized for ARM processors.",
+      "strengths": [
+        "Optimized for Raspberry Pi",
+        "Large community",
+        "Educational focus",
+        "Good documentation",
+        "Regular updates"
+      ],
+      "weaknesses": [
+        "ARM-only",
+        "Limited to Raspberry Pi hardware",
+        "Less powerful than x86",
+        "Smaller software selection"
+      ],
+      "targetUsers": [
+        "Students",
+        "Developers",
+        "Hobbyists"
+      ],
+      "baseDistro": "Debian",
+      "category": "Specialized",
+      "releaseModel": "Fixed",
+      "packageManager": "apt",
+      "officialWebsite": "https://www.raspberrypi.com/software/"
+    },
+    {
+      "slug": "uwuntu",
+      "name": "Uwuntu",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/UwUntu-Logo_ohne_Schriftzug.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#FF6B9D",
+        "secondary": "#C44569"
+      },
+      "description": "An obscure, meme-inspired Linux distribution with a playful twist on the Ubuntu name.",
+      "strengths": [
+        "Unique and fun",
+        "Community-driven",
+        "Lightweight",
+        "Experimental features",
+        "Niche appeal"
+      ],
+      "weaknesses": [
+        "Very small community",
+        "Limited support",
+        "Experimental nature",
+        "Not production-ready",
+        "Obscure documentation"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "Developers"
+      ],
+      "baseDistro": "Ubuntu",
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "apt",
+      "officialWebsite": "https://uwuntuos.site/"
+    },
+    {
+      "slug": "void-linux",
+      "name": "Void Linux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Void_Linux_logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#8B5CF6",
+        "secondary": "#7C3AED"
+      },
+      "description": "A rolling release Linux distribution built from scratch, featuring the XBPS package manager.",
+      "strengths": [
+        "Rolling release",
+        "Lightweight",
+        "Unique package manager (XBPS)",
+        "musl and glibc support",
+        "Minimal base system"
+      ],
+      "weaknesses": [
+        "Smaller community",
+        "Less software available",
+        "Requires technical knowledge",
+        "Less documentation"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "Developers",
+        "System Administrators"
+      ],
+      "baseDistro": null,
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "xbps",
+      "officialWebsite": "https://voidlinux.org"
+    },
+    {
+      "slug": "slackware",
+      "name": "Slackware",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Slackware_web_logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#0066CC",
+        "secondary": "#004499"
+      },
+      "description": "One of the oldest Linux distributions, known for its simplicity and Unix-like philosophy.",
+      "strengths": [
+        "Unix-like simplicity",
+        "Stable and reliable",
+        "Minimal changes",
+        "Good for learning",
+        "Long history"
+      ],
+      "weaknesses": [
+        "No dependency resolution",
+        "Manual package management",
+        "Steep learning curve",
+        "Less user-friendly",
+        "Older software"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "System Administrators"
+      ],
+      "baseDistro": null,
+      "category": "Specialized",
+      "releaseModel": "Fixed",
+      "packageManager": "pkgtool",
+      "officialWebsite": "https://www.slackware.com"
+    },
+    {
+      "slug": "solus",
+      "name": "Solus",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Solus.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#5294E2",
+        "secondary": "#3D6AA2"
+      },
+      "description": "An independently developed Linux distribution built from scratch, featuring the Budgie desktop.",
+      "strengths": [
+        "Independently developed",
+        "Beautiful Budgie desktop",
+        "Curated software selection",
+        "Good performance",
+        "Modern design"
+      ],
+      "weaknesses": [
+        "Smaller software repository",
+        "Smaller community",
+        "Less software than Ubuntu",
+        "Slower development"
+      ],
+      "targetUsers": [
+        "Beginners",
+        "Developers",
+        "Students"
+      ],
+      "baseDistro": null,
+      "category": "Desktop",
+      "releaseModel": "Rolling",
+      "packageManager": "eopkg",
+      "officialWebsite": "https://getsol.us"
+    },
+    {
+      "slug": "garuda-linux",
+      "name": "Garuda Linux",
+      "logoUrl": "https://garudalinux.org/assets/garuda-purple.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#FF6B35",
+        "secondary": "#F7931E"
+      },
+      "description": "An Arch-based Linux distribution with a focus on performance, aesthetics, and user-friendliness.",
+      "strengths": [
+        "Beautiful default theme",
+        "Performance optimizations",
+        "GUI tools for system management",
+        "Access to AUR",
+        "Multiple desktop environments"
+      ],
+      "weaknesses": [
+        "Can be resource-heavy",
+        "Smaller community",
+        "Some stability concerns",
+        "Less established"
+      ],
+      "targetUsers": [
+        "Gamers",
+        "Developers",
+        "Content Creators"
+      ],
+      "baseDistro": "Arch Linux",
+      "category": "Desktop",
+      "releaseModel": "Rolling",
+      "packageManager": "pacman",
+      "officialWebsite": "https://garudalinux.org"
+    },
+    {
+      "slug": "artix-linux",
+      "name": "Artix Linux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/ArtixLogo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#1793D1",
+        "secondary": "#0F3460"
+      },
+      "description": "An Arch-based Linux distribution without systemd, using alternative init systems.",
+      "strengths": [
+        "No systemd",
+        "Arch-based",
+        "Multiple init systems",
+        "Lightweight",
+        "Good for systemd critics"
+      ],
+      "weaknesses": [
+        "Smaller community",
+        "Requires technical knowledge",
+        "Less software compatibility",
+        "More complex setup"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "System Administrators"
+      ],
+      "baseDistro": "Arch Linux",
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "pacman",
+      "officialWebsite": "https://artixlinux.org"
+    },
+    {
+      "slug": "clear-linux",
+      "name": "Clear Linux",
+      "logoUrl": "https://www.clearlinux.org/sites/default/files/2017-12/clearlinux-logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#00B4D8",
+        "secondary": "#0077B6"
+      },
+      "description": "An Intel-optimized Linux distribution designed for cloud and edge computing performance.",
+      "strengths": [
+        "Intel-optimized",
+        "Excellent performance",
+        "Cloud-focused",
+        "Rolling release",
+        "Modern technologies"
+      ],
+      "weaknesses": [
+        "Intel-focused",
+        "Less suitable for desktop",
+        "Smaller community",
+        "Limited software"
+      ],
+      "targetUsers": [
+        "Developers",
+        "System Administrators",
+        "Enterprise Users"
+      ],
+      "baseDistro": null,
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "swupd",
+      "officialWebsite": "https://www.clearlinux.org"
+    },
+    {
+      "slug": "puppy-linux",
+      "name": "Puppy Linux",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Puppy_logo.svg",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920",
+      "colors": {
+        "primary": "#FFB347",
+        "secondary": "#FF8C00"
+      },
+      "description": "An extremely lightweight Linux distribution that can run entirely in RAM.",
+      "strengths": [
+        "Extremely lightweight",
+        "Runs in RAM",
+        "Fast boot times",
+        "Good for old hardware",
+        "Multiple variants"
+      ],
+      "weaknesses": [
+        "Limited software",
+        "Less user-friendly",
+        "Smaller community",
+        "Older interface"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "Hobbyists"
+      ],
+      "baseDistro": null,
+      "category": "Specialized",
+      "releaseModel": "Fixed",
+      "packageManager": "pet",
+      "officialWebsite": "https://puppylinux.com"
+    },
+    {
+      "slug": "bedrock-linux",
+      "name": "Bedrock Linux",
+      "logoUrl": "https://i.imgur.com/WjfKccD.png",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1920",
+      "colors": {
+        "primary": "#8B4513",
+        "secondary": "#A0522D"
+      },
+      "description": "A meta Linux distribution that allows you to mix and match components from other distributions.",
+      "strengths": [
+        "Mix components from different distros",
+        "Unique concept",
+        "Maximum flexibility",
+        "Experimental",
+        "Educational value"
+      ],
+      "weaknesses": [
+        "Very experimental",
+        "Complex setup",
+        "Small community",
+        "Not for beginners",
+        "Can be unstable"
+      ],
+      "targetUsers": [
+        "Power Users",
+        "Developers"
+      ],
+      "baseDistro": null,
+      "category": "Specialized",
+      "releaseModel": "Rolling",
+      "packageManager": "mixed",
+      "officialWebsite": "https://bedrocklinux.org"
+    }
+  ]
+}

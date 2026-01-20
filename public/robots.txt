@@ -1,0 +1,12 @@
+# robots.txt
+# Tells search engines which pages to crawl
+
+User-agent: *
+Allow: /
+
+# Disallow admin or private pages (if any)
+# Disallow: /admin
+# Disallow: /private
+
+# Sitemap location
+Sitemap: https://linux-reincarnation.vercel.app/sitemap.xml
